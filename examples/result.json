@@ -1,0 +1,11 @@
+{
+  "currency": "USD",
+  "records": 1,
+  "estimated_total_usd": "4.625000",
+  "budget_usd": "5.000000",
+  "over_budget": false,
+  "remaining_usd": "0.375000",
+  "by_model_usd": {
+    "fictional-model": "4.625000"
+  }
+}

@@ -1,0 +1,20 @@
+test_basic (test_usage_budget.UsageTests.test_basic) ... ok
+test_budget_equal (test_usage_budget.UsageTests.test_budget_equal) ... ok
+test_budget_exceeded (test_usage_budget.UsageTests.test_budget_exceeded) ... ok
+test_cache_bound (test_usage_budget.UsageTests.test_cache_bound) ... ok
+test_cached (test_usage_budget.UsageTests.test_cached) ... ok
+test_invalid_rate (test_usage_budget.UsageTests.test_invalid_rate) ... ok
+test_invalid_tokens (test_usage_budget.UsageTests.test_invalid_tokens) ... ok
+test_large (test_usage_budget.UsageTests.test_large) ... ok
+test_multiple (test_usage_budget.UsageTests.test_multiple) ... ok
+test_multiple_models (test_usage_budget.UsageTests.test_multiple_models) ... ok
+test_no_double_count (test_usage_budget.UsageTests.test_no_double_count) ... ok
+test_round_after_sum (test_usage_budget.UsageTests.test_round_after_sum) ... ok
+test_schema (test_usage_budget.UsageTests.test_schema) ... ok
+test_unknown_model (test_usage_budget.UsageTests.test_unknown_model) ... ok
+test_zero (test_usage_budget.UsageTests.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.001s
+
+OK
